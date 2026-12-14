@@ -39,7 +39,8 @@
 | **1600 × 1600** | 1.94x (97.0%) | 2.46x (61.6%) | 4.37x (54.7%) |
 | **2000 × 2000** | 1.94x (97.0%) | 3.53x (88.1%) | **7.18x (89.8%)** |
 
-![График ускорения перемножения матриц MPI](mpi_speedup.png)
+<img width="612" height="477" alt="image" src="https://github.com/user-attachments/assets/85afd865-50e3-40ee-acd5-065f68c1f6ca" />
+
 
 ---
 
